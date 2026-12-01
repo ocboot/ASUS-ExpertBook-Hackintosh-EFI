@@ -1,0 +1,36 @@
+{
+  "repo": "ASUS-ExpertBook-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ASUS ExpertBook",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS ExpertBook (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "asus",
+    "expertbook"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ASUS/ExpertBook/B9450FA",
+      "slug": "asus-expertbook-b9450fa-efi",
+      "title_en": "ASUS ExpertBook B9450FA",
+      "folder": "ASUS-ExpertBook-B9450FA",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/ExpertBook/P2451FB",
+      "slug": "asus-expertbook-p2451fb-efi",
+      "title_en": "ASUS ExpertBook P2451FB",
+      "folder": "ASUS-ExpertBook-P2451FB",
+      "version": "1.0.8"
+    }
+  ]
+}
