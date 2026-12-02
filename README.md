@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **ASUS ExpertBook B9450FA** — [EFI Download](https://github.com/ocboot/ASUS-ExpertBook-Hackintosh-EFI/releases/download/latest/ASUS-ExpertBook-B9450FA-EFI.7z) · [Details](https://ocboot.com/asus-expertbook-b9450fa-efi/)
-- **ASUS ExpertBook P2451FB** — [EFI Download](https://github.com/ocboot/ASUS-ExpertBook-Hackintosh-EFI/releases/download/latest/ASUS-ExpertBook-P2451FB-EFI.7z) · [Details](https://ocboot.com/asus-expertbook-p2451fb-efi/)
+- **ASUS ExpertBook B9450FA** — [EFI Download](https://github.com/ocboot/ASUS-ExpertBook-Hackintosh-EFI/releases/download/latest/ASUS-ExpertBook-B9450FA-EFI.7z) · [Details](https://ocboot.com/asus-expertbook-b9450fa-hackintosh-efi/)
+- **ASUS ExpertBook P2451FB** — [EFI Download](https://github.com/ocboot/ASUS-ExpertBook-Hackintosh-EFI/releases/download/latest/ASUS-ExpertBook-P2451FB-EFI.7z) · [Details](https://ocboot.com/asus-expertbook-p2451fb-hackintosh-efi/)
 
 ## Installation Guide
 
